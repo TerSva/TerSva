@@ -1,4 +1,4 @@
-# Ahoj, já jsem Tereza Britta Švanda! 👋
+# Hi, 
 
 Jsem **UI Designerka**, která miluje čistý vizuální styl a hledání nových cest v digitálním světě. Aktuálně se ponořuji do tajů **HTML a CSS**, abych svým návrhům dokázala vdechnout život přímo v prohlížeči.
 
